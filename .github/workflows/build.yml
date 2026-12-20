@@ -541,7 +541,18 @@ jobs:
                           -1, dp(68)
                       )
                   )
-
+                  root.addView(
+                      createButton("🖼  ГАЛЕРЕЯ") {
+                          UltraGallery(this@MainActivity).open()
+                      }.apply {
+                          textSize = 16f
+                          setTextColor(Color.WHITE)
+                          setBackgroundColor(Color.rgb(35, 35, 35))
+                      },
+                      LinearLayout.LayoutParams(
+                          -1, dp(52)
+                      )
+                  )
                   setContentView(root)
 
                   if (
